@@ -36,6 +36,12 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 ## FUNCTION TREE
 ![STICKER](https://user-images.githubusercontent.com/120178463/209825817-c45856dc-34e9-4f23-9501-a71c21d5edd9.png)
 
+
+# Functional Clustering 
+
+![image](https://user-images.githubusercontent.com/120178200/209845632-9bc2dbcd-edaf-4fc4-9888-83a41e117a42.png)
+
+
 ## Sub system identified
 1.  Handling Unit
 2.  Sticker Handling unit
