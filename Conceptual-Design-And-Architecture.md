@@ -35,6 +35,12 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 8 | It should label box | detection |   |   | 
 ## FUNCTION TREE
 ![STICKER](https://user-images.githubusercontent.com/120178463/209825817-c45856dc-34e9-4f23-9501-a71c21d5edd9.png)
+
+## Sub system identified
+1.  Handling Unit
+2.  Handling Sticker
+3.  Interface Unit
+4.  Casing
  
 
 
