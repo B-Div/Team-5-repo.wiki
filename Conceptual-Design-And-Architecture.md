@@ -38,7 +38,7 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 
 ## Sub system identified
 1.  Handling Unit
-2.  Handling Sticker
+2.  Sticker Handling unit
 3.  Interface Unit
 4.  Casing
  
