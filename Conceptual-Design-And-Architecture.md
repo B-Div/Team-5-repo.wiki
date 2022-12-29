@@ -1,7 +1,7 @@
 TEAM  NO-B05
 |ACTIVITY 1|
 |----------|
-|2.1 Establishment of Function tree|
+
 
 # Sticker labelling machine:
 
@@ -34,6 +34,8 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 7 | Machine on/off | Switch | Remote | Comand |  
 8 | It should label box | detection |   |   | 
 ## FUNCTION TREE
+
+## Establishment of Function tree
 ![STICKER](https://user-images.githubusercontent.com/120178463/209825817-c45856dc-34e9-4f23-9501-a71c21d5edd9.png)
 
 
