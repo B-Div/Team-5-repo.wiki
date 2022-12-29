@@ -47,6 +47,28 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 2.  Sticker Handling unit
 3.  Interface Unit
 4.  Casing
+# Concept generation
+### Concept 1
+<img src="https://user-images.githubusercontent.com/120178200/209914375-4be1261b-2fe2-4294-9e53-c317f8fbe941.png? w=5000" height="400" width="400"/>
+
+### Concept 2
+<img src="https://user-images.githubusercontent.com/120178200/209915344-6f2c2faa-1c1f-420e-8485-c214f2ca4504.png? w=5000" height="400" width="400"/>
+
+
+### Concept 3
+<img src="https://user-images.githubusercontent.com/120178200/209915885-4e687028-c3b9-4655-b5b6-6968671f1792.png? w=5000" height="400" width="400"/>
+
+### Concept 4
+<img src="https://user-images.githubusercontent.com/120178200/209916106-68b809f8-7b85-4bc8-bf15-41802464566e.png?w=5000" height="400" width="400"/>
+
+
+
+
+
+
+
+
+
  
 
 
