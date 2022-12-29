@@ -48,7 +48,7 @@ A lunch box manufacturing company prepares lunch boxes,because they manufacture 
 |5|it should be delivered within a month|
 
 
-# problem definition version 2
+# Problem definition version 2
 design an automatic sticker labelling machine which should be portabale,works using both electricity and battery and should contain storage for stickers.the machine should be a size of 1.5 feet and weight 2.5kg and should work atleast 3 hours continuously and machine should not cost more than 3000 and should be delivered within a month.
 
 
