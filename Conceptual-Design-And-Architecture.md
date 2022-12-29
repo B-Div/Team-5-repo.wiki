@@ -61,6 +61,22 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 ### Concept 4
 <img src="https://user-images.githubusercontent.com/120178200/209916106-68b809f8-7b85-4bc8-bf15-41802464566e.png?w=5000" height="400" width="400"/>
 
+# Write pugh chart for the 4 alternative
+ 
+# Designs shown in figures
+|Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|--------|--------|--------|--------|
+|Safety|6|++|++|++|+|
+|Ease of use|4|++|-|--|+|
+|portability|5|++|-|-|-|
+|Use of standard parts|8|-|+|+|+|
+|cost|5|-|+|+|++|
+|Score(+)||30|25|25|28|
+|score(-)||13|9|13|5|
+|Total|28|17|14|12|23|
+
+
+
 
 
 
