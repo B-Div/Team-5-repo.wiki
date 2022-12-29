@@ -19,3 +19,23 @@ ED-1
 Problem definition:
 
 A lunch box manufacturing company prepares lunch boxes,because they manufacture boxes in huge quantity,the owner wishes to go for automatic labelling machines to label brand name on top of lunch boxes.
+
+## Basic Survey and Requirements :
+
+|Sl.no|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|1|weight of machine| It should not exceed 2.5 kgs and easy to tansport|
+|2|cost of machine| It should be around 3500 rupees|
+|3|Materials should be used| Materials to be used are of better quality and light weight|
+|4|Size of machine| 2 cubic feet|
+
+1.3 IDENTIFYING CLIENTS OBJECTIVES
+
+|Sl.No| Objectives|
+|-----|-----------|
+|1|It should label the sticker|
+|2|It should be autometic|
+|3|It should be portable|
+|4|Both electricity and batttery|
+|5|Yes the storage is required|
+|6|It should be black colour|
