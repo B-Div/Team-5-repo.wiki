@@ -19,7 +19,7 @@ ED-1
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |1|weight of machine| It should not exceed 2.5 kgs and easy to tansport|
-|2|cost of machine| It should be around 3500 rupees|
+|2|cost of machine| It should be around 3000 rupees|
 |3|Materials should be used| Materials to be used are of better quality and light weight|
 |4|Size of machine| 2 cubic feet|
 
