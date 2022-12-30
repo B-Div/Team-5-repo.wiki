@@ -1,7 +1,7 @@
 
 |SL no|Question|Answers|Objective|Function|Constraints|
 |----|---------|-------|----------|--------|-----------|
-|1|Hi sir how may i help you?|I want a sticker labelling machine|Yes|-|-|
+|1|Hi sir how may i help you?|I want a sticker labelling machine|-|-|yes|
 |2|Do you prefer automatic or semi automatic|I prefer automatic|-|Yes|-|
 |3|what size you are expecting?|make it 2 cubic feet|-|-|Yes|
 |4|should it run on battery or electricity?|both battery and electricity|Yes|-|-|
