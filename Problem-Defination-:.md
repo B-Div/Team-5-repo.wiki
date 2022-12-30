@@ -4,7 +4,7 @@ ED-1
 |----|---------|-------|----------|--------|-----------|
 |1|Hi sir how may i help you?|I want a sticker labelling machine|Yes|-|-|
 |2|Do you prefer automatic or semi automatic|I prefer automatic|-|Yes|-|
-|3|what size you are expecting?|make it (1.5*1.5*1.5)feet|-|-|Yes|
+|3|what size you are expecting?|make it 2 cubic feet|-|-|Yes|
 |4|should it run on battery or electricity?|both battery and electricity|Yes|-|-|
 |5|How many sticker should it label in one minute?|maybe 2 to 3|-|Yes|-|
 |6|what size of sticker machine should print|around 150mm*50mm|-|-|Yes|
