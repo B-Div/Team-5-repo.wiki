@@ -1,4 +1,3 @@
-ED-1
 
 |SL no|Question|Answers|Objective|Function|Constraints|
 |----|---------|-------|----------|--------|-----------|
