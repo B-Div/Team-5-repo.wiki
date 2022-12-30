@@ -68,14 +68,14 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 # Designs shown in figures
 |Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|6|++|++|++|+|
-|Ease of use|4|++|-|--|+|
-|portability|5|++|-|-|-|
-|Use of standard parts|8|-|+|+|+|
-|cost|5|-|+|+|++|
-|Score(+)||30|25|25|28|
-|score(-)||13|9|13|5|
-|Total|28|17|14|12|23|
+|Safety|6|++|++|datum|+|
+|Ease of use|4|++|-|datum|+|
+|portability|5|++|-|datum|-|
+|Use of standard parts|8|-|+|datum|+|
+|cost|5|-|+|datum|++|
+|Score(+)||30|25||28|
+|score(-)||13|9||5|
+|Total|28|17|14||23|
 
 
 
