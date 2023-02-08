@@ -1,4 +1,3 @@
-TEAM  NO-B05
 |ACTIVITY 1|
 |----------|
 
