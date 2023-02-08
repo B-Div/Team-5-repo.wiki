@@ -1,7 +1,3 @@
-|ACTIVITY 1|
-|----------|
-
-
 # Sticker labelling machine:
 
 
