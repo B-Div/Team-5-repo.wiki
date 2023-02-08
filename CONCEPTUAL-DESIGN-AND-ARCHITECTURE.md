@@ -21,7 +21,7 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 10 |   | Sticker base
 11 |   | Labelling Sticker
 
-# Morphological Chart
+## Morphological Chart
 --
 |Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 |---|--|--|--|--|--|
@@ -33,18 +33,19 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 6 | process completion indicator | Buzzer | LCD Screen pay | LED Indicator | Speaker
 7 | Machine on/off | Switch | Remote | Comand |  
 8 | labeled box | detection |   |   | 
-## FUNCTION TREE
 
+
+# FUNCTION TREE
 ## Establishment of Function tree
 ![STICKER](https://user-images.githubusercontent.com/120178463/209825817-c45856dc-34e9-4f23-9501-a71c21d5edd9.png)
 
 
-# Functional Clustering 
+### Functional Clustering 
 
 ![image](https://user-images.githubusercontent.com/120178200/209845632-9bc2dbcd-edaf-4fc4-9888-83a41e117a42.png)
 
 
-## Sub system identified
+### Sub system identified
 1.  Handling Unit
 2.  Sticker Handling unit
 3.  Interface Unit
@@ -65,7 +66,7 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 
 # Write pugh chart for the 4 alternative
  
-# Designs shown in figures
+## Designs shown in figures
 |Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|6|++|++|+|+|
