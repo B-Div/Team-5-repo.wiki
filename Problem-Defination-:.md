@@ -1,24 +1,24 @@
 
-|SL no|Question|Answers|Objective|Function|Constraints|
+|SL.NO|Question|Answers|Objective|Function|Constraints|
 |----|---------|-------|----------|--------|-----------|
-|1|Hi sir how may i help you?|I want a sticker labelling machine|-|-|yes|
-|2|Do you prefer automatic or semi automatic|I prefer automatic|-|Yes|-|
-|3|what size you are expecting?|make it 2 cubic feet|-|-|Yes|
-|4|should it run on battery or electricity?|both battery and electricity|Yes|-|-|
+|1|Hi sir,How may i help you?|I want a sticker labelling machine|yes|-|-|
+|2|Do you prefer automatic or semi automatic|I prefer automatic|yes|-|-|
+|3|Shat size you are expecting?|make it 2 cubic feet|-|-|Yes|
+|4|Should it run on battery or electricity?|Both battery and electricity|Yes|-|-|
 |5|How many sticker should it label in one minute?|maybe 2 to 3|-|Yes|-|
-|6|what size of sticker machine should print|around 150mm*50mm|-|-|Yes|
-|7|sould it be portable?|yes sir|yes|-|-|
+|6|What size of sticker machine should print|around 150mm*50mm|-|-|Yes|
+|7|Sould it be portable?|yes sir|yes|-|-|
 |8|What color do you prefer|black|yes|-|-|
-|9|Do you prefer music indication?|Yes sir|-|Yes|-|
+|9|Do you prefer music indication?|Yes I prefer a buzzer|yes|-|-|
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
-|11|What is your budget sir|Around Rs3000/-|-|-|Yes|
+|11|What is your budget sir|Around Rs3000/-|-|-|yes|
 
 ## Basic Survey and Requirements :
 
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|1|weight of machine| It should not exceed 2.5 kgs and easy to tansport|
-|2|cost of machine| It should be around 3000 rupees|
+|1|Weight of machine| It should not exceed 2.5 kgs and easy to tansport|
+|2|Cost of machine| It should be around 3000 rupees|
 |3|Materials should be used| Materials to be used are of better quality and light weight|
 |4|Size of machine| 2 cubic feet|
 
@@ -35,7 +35,7 @@
 
 # Problem definition version 1:
 
-A lunch box manufacturing company prepares lunch boxes,because they manufacture boxes in huge quantity,the owner wishes to go for automatic labelling machines to label brand name on top of lunch boxes.
+A lunch box manufacturing company prepares Sticker labelling machine ,because they manufacture boxes in huge quantity,The owner wishes to go for automatic labelling machines to label brand name on top of lunch boxes.
 
 # INDENTIFYING CLIENTS CONSTRAINTS
 |Si.no|constraints|
@@ -43,21 +43,18 @@ A lunch box manufacturing company prepares lunch boxes,because they manufacture 
 |1|it should be 2 cubic feet|
 |2|it should not exceed 2.5kg|
 |3|around rs3000/-|
-|4|it should atleast 3hours|
-|5|it should be delivered within a month|
-
 
 # Problem definition version 2
-design an automatic sticker labelling machine which should be portabale,works using both electricity and battery and should contain storage for stickers.the machine should be a size of 2 feet and weight 2.5kg and should work atleast 3 hours continuously and machine should not cost more than 3000 and should be delivered within a month.
+Design an automatic sticker labelling machine which should be portabale,works using both electricity and battery and should contain storage for stickers.the machine should be a size of 2 feet and weight 2.5kg machine should not cost more than 3000 and should be delivered within a month.
 
 
 # Identifying clients functions:
 
 |SI.NO|Functions|
 |-----|---------|
-|1|it should label 2 sticker at a time|
+|1|It should label a sticker at a time|
 |2|yes we require a indicator in the machine|
-|3|Yes we need indicator after completely stickering 2 labels|
+|3|Yes we need indicator after completely stickering a label|
 
 # Problem definition version 3
 
