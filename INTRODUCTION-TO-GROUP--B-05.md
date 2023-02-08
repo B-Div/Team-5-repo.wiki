@@ -1,4 +1,4 @@
- ## MENTOR:PROF-Niranjan Pattar
+# MENTOR:PROF-Niranjan Pattar
 |Sl.no|Name|Address|Hobbies|Photo|
 |-----|----|------|------|----|
 |1|Prabhayya s Muttagi|Kodekal|Playing cricket|<img src="https://user-images.githubusercontent.com/120178463/207390063-2e7ae2b3-cc7d-427e-9389-5c17d1824bbe.png?w=2000" height="100" width="100"/>
