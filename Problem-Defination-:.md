@@ -13,7 +13,7 @@
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
 |11|What is your budget sir|Around Rs3000/-|-|-|yes|
 
-## Basic Survey and Requirements :
+# Basic Survey and Requirements :
 
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
@@ -22,7 +22,7 @@
 |3|Materials should be used| Materials to be used are of better quality and light weight|
 |4|Size of machine| 2 cubic feet|
 
-# 1.3 IDENTIFYING CLIENTS OBJECTIVES
+# Identifying clients objectives
 
 |Sl.No| Objectives|
 |-----|-----------|
@@ -37,18 +37,18 @@
 
 A lunch box manufacturing company prepares Sticker labelling machine ,because they manufacture boxes in huge quantity,The owner wishes to go for automatic labelling machines to label brand name on top of lunch boxes.
 
-# INDENTIFYING CLIENTS CONSTRAINTS
+## Identifying clients contraints
 |Si.no|constraints|
-|-----|------------|
+|-----|----------|
 |1|it should be 2 cubic feet|
 |2|it should not exceed 2.5kg|
 |3|around rs3000/-|
 
-# Problem definition version 2
+## Problem definition version 2
 Design an automatic sticker labelling machine which should be portabale,works using both electricity and battery and should contain storage for stickers.the machine should be a size of 2 feet and weight 2.5kg machine should not cost more than 3000 and should be delivered within a month.
 
 
-# Identifying clients functions:
+### Identifying clients functions:
 
 |SI.NO|Functions|
 |-----|---------|
@@ -56,6 +56,6 @@ Design an automatic sticker labelling machine which should be portabale,works us
 |2|yes we require a indicator in the machine|
 |3|Yes we need indicator after completely stickering a label|
 
-# Problem definition version 3
+### Problem definition version 3
 
 Design a sticker labeling machine which should be portable,works using both electricity and battery and should consists a storage for sticker labels and machine should be size of 2 cubic feet and weight of 2.5kg it should work atleast 3 hours continuously ,and machine should not cost more than 3000/-and should be delivered within a moth.the machine should label 2 sticker at a time,and should indicate the user whether the machine is on or off,and also sticker is completely labelled.
