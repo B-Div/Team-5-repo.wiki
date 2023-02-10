@@ -26,8 +26,8 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 4 | Box holder | edge clamping | Gripper belt | Robotic Clamp | Mechanical Holder
 5 | Sticker base | Rotating disk | Linkage Mechanism | Rotating cylinder | Cam mechanism
 6 | process completion indicator | Buzzer | LCD Screen pay | LED Indicator | Speaker
-7 | Machine on/off | Switch | Remote | Comand |  
-8 | labeled box | detection |   |   | 
+7 | Machine on/off | Switch | Remote | Command |  
+8 | labelled box | detection |   |   | 
 
 
 # FUNCTION TREE
