@@ -3,8 +3,10 @@
 <img src="https://user-images.githubusercontent.com/120178492/218072020-6290df75-de5a-404a-ba66-3ef646b294c9.jpg?w=2000" height="350"  width="450">
 
 # CALCULATION FOR OUR PROJECT
-|I)For selection of DC Motor:|
+|I)For selection of DC Motor:
+
                 |=>Force=Mass *gravity|
+
                       F=m*g
                       F=0.51*9.8
                       F=4.998 N
