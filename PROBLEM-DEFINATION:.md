@@ -3,7 +3,7 @@
 |----|---------|-------|----------|--------|-----------|
 |1|Hi sir,How may i help you?|I want a sticker labelling machine|yes|-|-|
 |2|Do you prefer automatic or semi automatic|I prefer automatic|yes|-|-|
-|3|Shat size you are expecting?|make it 2 cubic feet|-|-|Yes|
+|3|what size you are expecting?|make it 2 cubic feet|-|-|Yes|
 |4|Should it run on battery or electricity?|Both battery and electricity|Yes|-|-|
 |5|How many sticker should it label in one minute?|maybe 2 to 3|-|Yes|-|
 |6|What size of sticker machine should print|around 150mm*50mm|-|-|Yes|
