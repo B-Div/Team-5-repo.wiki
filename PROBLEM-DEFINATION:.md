@@ -27,7 +27,7 @@
 |Sl.No| Objectives|
 |-----|-----------|
 |1|It should label the sticker|
-|2|It should be autometic|
+|2|It should be automatic|
 |3|It should be portable|
 |4|Both electricity and batttery|
 |5|Yes the storage is required|
