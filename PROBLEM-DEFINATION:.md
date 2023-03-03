@@ -7,7 +7,7 @@
 |4|Should it run on battery or electricity?|Both battery and electricity|Yes|-|-|
 |5|How many sticker should it label in one minute?|maybe 2 to 3|-|Yes|-|
 |6|What size of sticker machine should print|around 150mm*50mm|-|-|Yes|
-|7|Sould it be portable?|yes sir|yes|-|-|
+|7|Should it be portable?|yes sir|yes|-|-|
 |8|What color do you prefer|black|yes|-|-|
 |9|Do you prefer music indication?|Yes I prefer a buzzer|yes|-|-|
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
