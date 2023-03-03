@@ -42,7 +42,7 @@ A lunch box manufacturing company prepares Sticker labelling machine ,because th
 |-----|----------|
 |1|it should be 2 cubic feet|
 |2|it should not exceed 2.5kg|
-|3|around Rs3000/-|
+|3|Around Rs3000/-|
 
 ## Problem definition version 1
 Design an automatic sticker labelling machine which should be portabale,works using both electricity and battery and should contain storage for stickers.the machine should be a size of 2 feet and weight 2.5kg machine should not cost more than 3000 and should be delivered within a month.
