@@ -58,4 +58,4 @@ Design an automatic sticker labelling machine which should be portabale,works us
 
 ### Problem definition version 2
 
-Design a sticker labeling machine which should be portable,works using both electricity and battery and should consists a storage for sticker labels and machine should be size of 2 cubic feet and weight of 2.5kg it should work atleast 3 hours continuously ,and machine should not cost more than 3000/-and should be delivered within a moth.the machine should label 2 sticker at a time,and should indicate the user whether the machine is on or off,and also sticker is completely labelled.
+Design a sticker labeling machine which should be portable,works using both electricity and battery and should consists a storage for sticker labels and machine should be size of 2 cubic feet and weight of 2.5kg it should work atleast 3 hours continuously ,and machine should not cost more than 3000/-and should be delivered within a month.the machine should label 2 sticker at a time,and should indicate the user whether the machine is on or off,and also sticker is completely labelled.
