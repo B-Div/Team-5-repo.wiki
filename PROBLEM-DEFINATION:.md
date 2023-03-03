@@ -8,7 +8,7 @@
 |5|How many sticker should it label in one minute?|maybe 2 to 3|-|Yes|-|
 |6|What size of sticker machine should print|around 150mm*50mm|-|-|Yes|
 |7|Should it be portable?|yes sir|yes|-|-|
-|8|What color do you prefer|black|yes|-|-|
+|8|What colour do you prefer|black|yes|-|-|
 |9|Do you prefer music indication?|Yes I prefer a buzzer|yes|-|-|
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
 |11|What is your budget sir|Around Rs3000/-|-|-|yes|
