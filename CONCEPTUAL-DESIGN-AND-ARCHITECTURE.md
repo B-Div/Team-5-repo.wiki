@@ -2,7 +2,7 @@
 
 
 
-TEAM5 | Functions from User Perspective | Functions from Designer perspective
+TEAM05 | FUNCTIONS FROM USER PERSPECTIVE | FUNCTION FROM DESIGNER'S
 -- | -- | --
 1 | Sticker labelling machine | Machine should start
 2 |   | Box should be placed on machine
