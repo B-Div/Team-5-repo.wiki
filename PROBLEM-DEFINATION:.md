@@ -60,7 +60,7 @@ step 1prepare a list of design constaints
 |3|Around Rs3000/-|
 
 
-### identifying clients functions:
+### Identifying clients functions:
 
 |SI.NO|FUNCTIONS|
 |-----|---------|
