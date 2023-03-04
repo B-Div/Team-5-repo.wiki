@@ -64,6 +64,10 @@ Design an automatic sticker labelling machine which should be portabale,works us
 
 ### Identifying clients functions:
 
+step 1:prepare a list of design functions
+
+    Table 5: identified functions
+
 |SI.NO|FUNCTIONS|
 |-----|---------|
 |1|it should label a sticker at a time|
