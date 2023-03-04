@@ -3,7 +3,7 @@
 A lunch box manufacturing company prepares sticker labelling machine,because they manufacture boxes in huge quantity,the owner wishes to go for automatic labelling machine to label brand name on top of lunch boxes.
 
        Table 1:questions and answers               
-1.PROBLEM DEFINATION
+2.1 PROBLEM DEFINATION
 |SL.NO|Question|Answers|Objective|Function|Constraints|
 |----|---------|-------|----------|--------|-----------|
 |1|Hi sir,How may i help you?|I want a sticker labelling machine|yes|-|-|
@@ -18,7 +18,7 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
 |11|What is your budget sir|Around Rs3000/-|-|-|yes|
 
-1.2 Basic Survey and Requirements :
+2.2 Basic Survey and Requirements :
 
 step 1:prepare a list of design objectives
 
@@ -31,7 +31,7 @@ step 1:prepare a list of design objectives
 |3|Materials should be used| Materials to be used are of better quality and light weight|
 |4|Size of machine| 2 cubic feet|
 
-# Identifying clients objectives
+# 2.3 Identifying clients objectives
 
 step 1:prepare a list of design objectives
 
@@ -47,7 +47,7 @@ step 1:prepare a list of design objectives
 |6|It should be black colour|
 
 
-## Identifying clients contraints
+## 1.4 Identifying clients contraints
 
 step 1prepare a list of design constaints
 
