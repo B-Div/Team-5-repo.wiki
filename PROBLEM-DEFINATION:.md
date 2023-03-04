@@ -18,7 +18,7 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
 |11|What is your budget sir|Around Rs3000/-|-|-|yes|
 
-#1.2 Basic Survey and Requirements :
+1.2 Basic Survey and Requirements :
 
 step 1:prepare a list of design objectives
 
