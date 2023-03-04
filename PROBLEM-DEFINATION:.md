@@ -19,7 +19,9 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 |11|What is your budget sir|Around Rs3000/-|-|-|yes|
 
 #1.2 Basic Survey and Requirements :
+
 step 1:prepare a list of desifn objectives
+
              Table 2:observation from a literature survey
          
 |Sl.no|Observation from Surveys|Requirements|
