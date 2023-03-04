@@ -47,7 +47,7 @@ step 1:prepare a list of design objectives
 |6|It should be black colour|
 
 
-## 1.4 Identifying clients contraints
+## 2.4 Identifying clients contraints
 
 step 1prepare a list of design constaints
 
@@ -62,7 +62,7 @@ step 1prepare a list of design constaints
 ## Problem definition version 1
 Design an automatic sticker labelling machine which should be portabale,works using both electricity and battery and should contain storage for stickers.the machine should be a size of 2 feet and weight 2.5kg machine should not cost more than 3000 and should be delivered within a month.
 
-### Identifying clients functions:
+### 2.5 Identifying clients functions:
 
 step 1:prepare a list of design functions
 
