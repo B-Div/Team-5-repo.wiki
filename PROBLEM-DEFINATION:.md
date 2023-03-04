@@ -22,7 +22,7 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 
 step 1:prepare a list of design objectives
 
-       Table 2:observation ffrom a literature survey      
+       Table 2:observation from a literature survey      
          
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
