@@ -1,3 +1,6 @@
+# NEED STATEMENT:
+
+A lunch box manufacturing company prepares sticker labelling machine,because they manufacture boxes in huge quantity,the owner wishes to go for automatic labelling machine to label brand name on top of lunch boxes.
 
 |SL.NO|Question|Answers|Objective|Function|Constraints|
 |----|---------|-------|----------|--------|-----------|
