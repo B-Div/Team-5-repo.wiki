@@ -36,9 +36,6 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 |5|Yes the storage is required|
 |6|It should be black colour|
 
-# NEED STATEMENT:
-
-A lunch box manufacturing company prepares Sticker labelling machine ,because they manufacture boxes in huge quantity,The owner wishes to go for automatic labelling machines to label brand name on top of lunch boxes.
 
 ## Identifying clients contraints
 |Si.no|constraints|
