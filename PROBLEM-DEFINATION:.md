@@ -18,8 +18,10 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 |10|Do you prefer digital display?|Do it sir|-|Yes|-|
 |11|What is your budget sir|Around Rs3000/-|-|-|yes|
 
-# Basic Survey and Requirements :
-
+#1.2 Basic Survey and Requirements :
+step 1:prepare a list of desifn objectives
+             Table 2:observation from a literature survey
+         
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |1|Weight of machine| It should not exceed 2.5 kgs and easy to tansport|
