@@ -2,7 +2,7 @@
 
 A lunch box manufacturing company prepares sticker labelling machine,because they manufacture boxes in huge quantity,the owner wishes to go for automatic labelling machine to label brand name on top of lunch boxes.
 
-                  Table 1:questions and answers 
+       Table 1:questions and answers               
 1.PROBLEM DEFINATION
 |SL.NO|Question|Answers|Objective|Function|Constraints|
 |----|---------|-------|----------|--------|-----------|
@@ -22,7 +22,7 @@ A lunch box manufacturing company prepares sticker labelling machine,because the
 
 step 1:prepare a list of design objectives
 
-             Table 2:observation from a literature survey
+       Table 2:observation ffrom a literature survey      
          
 |Sl.no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
