@@ -1,4 +1,4 @@
-## 1.1 Sticker labelling machine:
+# ## 1.1 Sticker labelling machine:
 
 
 
